@@ -1,5 +1,18 @@
-Welcome to the offervault-api wiki!
-# My Offers
+# Getting started with minimob offervault api
+# Introduction
+minimob offervault api allow access to the following resources and actions of minimob offervault service
+* available offers: all offers that are available to you and you can by requesting approval have access to use them
+* available offer details: detailed information for a perticular offer
+* my offers: all offers that you have access to use 
+* my offer details: detailed information for a particular offer that you allowed to use
+* approval request: for gaining access you must send an aproval request for a particular offer
+
+minimob offersvault api is NOT and adserving api. It's only purpose is to help you to implement automated offer injestion in your system and not for direct ad serving, by using the technology platform you might suite best for your case.
+
+## Prerequisites 
+For having access to offervault api you must have a valid minimob account. Each minimob account is uniquely associated with a randomly generated api key. All request require the paramter api key in order to identify and authorize your request.
+
+## My Offers
 This API Call returns all your offers in a condensed format
 Url: http://dashboard.minimob.com/api/myoffers/?apikey=2de2d440-bce2-11e4-9ec3-49138587f907
 HTTP method: GET
