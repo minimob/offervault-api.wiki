@@ -7,7 +7,7 @@ minimob offervault api allows access to the following resources and actions of m
 * my offer details: detailed information for a particular offer that you allowed to use
 * approval request: for gaining access you must send an aproval request for a particular offer
 
-minimob offersvault api is NOT and adserving api. It's only purpose is to help you to implement automated offer injestion in your system and not for direct ad serving, by using the technology platform you might suite best for your case.
+minimob offersvault api is NOT and adserving api. It's one and only purpose is to help you to implement automated offer injestion in your system and not for direct ad serving, by using the technology platform you might suite best for your case.
 
 ## Prerequisites 
 For having access to offervault api you must have a valid minimob account. Each minimob account is uniquely associated with a randomly generated api key. All request require the paramter api key in order to identify and authorize your request.
