@@ -19,6 +19,6 @@ Tha API is based on HTTP protocol and all data interchanged are in JSON format.
 ### My Offers
 >This API Call returns all your offers in a condensed format
 
-*Url:* http://dashboard.minimob.com/api/myoffers/?apikey=2de2d440-bce2-11e4-9ec3-49138587f907
-*HTTP method:* GET
-*Returns:* json array of objects
+*Url:* http://dashboard.minimob.com/api/myoffers/?apikey=2de2d440-bce2-11e4-9ec3-49138587f907  
+*HTTP method:* GET  
+*Returns:* json array of objects  
