@@ -1,6 +1,6 @@
 # Getting started with minimob offervault api
 # Introduction
-minimob offervault api allow access to the following resources and actions of minimob offervault service
+minimob offervault api allows access to the following resources and actions of minimob offervault service
 * available offers: all offers that are available to you and you can by requesting approval have access to use them
 * available offer details: detailed information for a perticular offer
 * my offers: all offers that you have access to use 
